@@ -1,0 +1,22 @@
+px4_sensor_combined_to_imu:
+  ros__parameters:
+    input_topic: /fmu/out/sensor_combined
+    timesync_topic: /fmu/out/timesync_status
+    output_topic: /imu
+    use_flu_frame: false
+    frame_id: px4_imu_frd
+    require_timesync_gate: false
+    reject_on_clipping: false
+    max_accel_gyro_skew_us: 5000
+    max_dt_jitter_us: 500
+    diagnostics_period_sec: 5.0
+
+px4_odom_to_px4:
+  ros__parameters:
+    vins_fusion_input: false
+    input_topic: /ov_msckf/odomimu
+    output_topic: /fmu/in/vehicle_visual_odometry
+    imu_is_flu: false
+    max_publish_rate_hz: 30.0
+    max_position_jump_m: 1.0
+    diagnostics_period_sec: 5.0

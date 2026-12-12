@@ -1,0 +1,26 @@
+# 机载电脑（Orange Pi）底座依赖工作空间清单（导入到 ~/uav_deps_ws/src）
+# 用法:
+#   sudo apt install -y python3-vcstool
+#   mkdir -p ~/uav_deps_ws/src
+#   vcs import ~/uav_deps_ws/src < ~/uav_app_ws/src/scurm_uav_stack/repos/onboard.repos
+repositories:
+  px4_msgs:
+    type: git
+    url: https://github.com/PX4/px4_msgs.git
+    version: release/1.16
+
+  Micro-XRCE-DDS-Agent:
+    type: git
+    url: https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+    version: v2.4.2
+
+  open_vins:
+    type: git
+    url: https://github.com/IssacaYummy/open_vins_scurm2027.git
+    version: my-openvins
+
+  # Fork ZJU-FAST-Lab/ego-planner-swarm 后，如仓库名不同请同步更新下方 url
+  ego-planner-swarm:
+    type: git
+    url: https://github.com/IssacaYummy/ego-planner-swarm-scurm2027.git
+    version: my-ego

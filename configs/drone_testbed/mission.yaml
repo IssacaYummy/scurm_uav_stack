@@ -1,0 +1,40 @@
+offboard_mission:
+  ros__parameters:
+    auto_start: false
+    fly_route: true
+    offboard_land: true
+    status_topic: /fmu/out/vehicle_status_v1
+    target_system: 1
+    target_component: 1
+    source_system: 1
+    source_component: 191
+    takeoff_height_m: 1.0
+    horizontal_speed_m_s: 0.3
+    vertical_speed_m_s: 0.2
+    # Offboard liftoff parameters (handles PX4 COM_SPOOLUP_TIME + MPC_TKO_RAMP_T before smooth climb).
+    liftoff_target_height_m: 0.4
+    liftoff_speed_m_s: 0.3
+    liftoff_altitude_m: 0.08
+    liftoff_timeout_s: 12.0
+    # Offboard landing descent rate; must exceed 1.1 * LNDMC_Z_VEL_MAX (0.275 m/s at default 0.25).
+    land_speed_m_s: 0.45
+    # Forward/right offsets from the launch point, rotated by launch heading.
+    # Set fly_route=false for takeoff, hover, land without horizontal flight.
+    waypoints_forward_right_m: [0.5, 0.0, 0.5, 0.5, 0.0, 0.5, 0.0, 0.0]
+    hover_time_s: 3.0
+    waypoint_hold_s: 2.0
+    position_tolerance_m: 0.15
+    velocity_tolerance_m_s: 0.15
+    max_radius_m: 2.0
+    max_height_m: 1.5
+    max_tracking_error_m: 0.75
+    prestream_time_s: 2.0
+    command_timeout_s: 10.0
+    settle_timeout_s: 15.0
+    mission_timeout_s: 120.0
+    position_timeout_s: 0.5
+    status_timeout_s: 3.0
+    land_feedback_timeout_s: 3.0
+    require_vio: true
+    vio_timeout_s: 0.35
+    min_vio_rate_hz: 15.0
