@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>px4_imu_bridge</name>
+  <version>0.1.1</version>
+  <description>Convert PX4 SensorCombined into timestamp-preserving Imu for calibration.</description>
+  <maintainer email="orangepi@example.com">orangepi</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>px4_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

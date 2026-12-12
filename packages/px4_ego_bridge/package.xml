@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>px4_ego_bridge</name>
+  <version>0.1.0</version>
+  <description>PX4 EKF2 to EGO-Planner (NED/FRD to ENU/FLU + 180-deg D430 camera pose) bridge and Offboard tracker.</description>
+  <maintainer email="orangepi@example.com">orangepi</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>px4_msgs</depend>
+  <depend>quadrotor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>tf2_ros</depend>
+  <depend>Eigen3</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ego_planner</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
